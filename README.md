@@ -30,6 +30,14 @@
     <a href="#-connect">Connect</a>
   </p>
 
+  <br />
+
+  <p align="center">
+    <a href="https://papun-portfolio.vercel.app/">
+      <img src="./src/assets/portfolio-preview.png" alt="Papun Patra Portfolio Preview" width="100%" style="border-radius: 8px; border: 1px solid rgba(212,175,55,0.3);" />
+    </a>
+  </p>
+
 </div>
 
 ---
